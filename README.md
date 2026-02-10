@@ -1,0 +1,25 @@
+# Custom Hexdump Tool
+
+This project is my own implementation of a **hexdump** utility, inspired by the classic `hexdump` tool from Linux utilities.
+
+The goal was to understand how binary data is actually represented and displayed at a low level, and to recreate that behavior from scratch as a learning exercise.
+
+## Why This Project?
+
+While learning about file formats and low-level data representation, I got curious about how tools like `hexdump` work internally. Instead of just using the existing tool, I decided to build my own version to really understand the process.
+
+## The Cool Part ✨
+
+Once the tool was working, I tried dumping:
+- The source code of the program itself
+- The compiled `.exe` file
+
+Seeing the raw bytes of my *own code* and executable was honestly one of the coolest parts of this project. It really drives home how everything eventually becomes bytes.
+
+## Features
+
+- Displays file contents in hexadecimal format
+- Shows the corresponding ASCII representation
+- Works on any binary file, including executables
+
+
