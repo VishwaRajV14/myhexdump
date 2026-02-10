@@ -14,6 +14,9 @@ Once the tool was working, I tried dumping:
 - The source code of the program itself
 - The compiled `.exe` file
 
+<img width="707" height="982" alt="image" src="https://github.com/user-attachments/assets/04e01e04-deba-4b57-ad9d-ff17049b77e1" />
+
+
 Seeing the raw bytes of my *own code* and executable was honestly one of the coolest parts of this project. It really drives home how everything eventually becomes bytes.
 
 ## Features
@@ -21,5 +24,6 @@ Seeing the raw bytes of my *own code* and executable was honestly one of the coo
 - Displays file contents in hexadecimal format
 - Shows the corresponding ASCII representation
 - Works on any binary file, including executables
+
 
 
